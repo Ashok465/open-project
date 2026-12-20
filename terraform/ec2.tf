@@ -1,6 +1,6 @@
 resource "aws_instance" "openproject" {
-  ami                    = "ami-04aa9c1183f97d9aa"
-  instance_type          = "t3.small" # Open project needs at least 2GB RAM if small is giving slow response to me plese use t3.medium instance
+  ami                    = "ami-013f91d7f79da8fd1"
+  instance_type          = "t3.medium" # Open project needs at least 2GB RAM, small is giving slow response to me plese use t3.medium instance.
   subnet_id              = aws_subnet.public_az1.id
   vpc_security_group_ids = [aws_security_group.ec2.id]
   availability_zone      = "ap-south-2a"
